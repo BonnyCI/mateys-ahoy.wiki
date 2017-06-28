@@ -25,5 +25,6 @@
 * Xavier J, Macedo A, Maia MA (2014) Understanding the popularity of reporters and assignees in the Github. In: The 26th international conference on software engineering and knowledge engineering, Hyatt Regency, Vancouver, BC, Canada, July 1–3, 2013, pp 484–489
 * Yu Y, Yin G, Wang HM, Wang T (2014) Exploring the patterns of social behavior in Github. In: Proceedings of the 1st international workshop on crowd-based software development methods and technologies, CrowdSoft 2014, Hong Kong, China, November 17, 2014, pp 31–36
 * Yu Y, Wang HM, Filkov V, Devanbu PT, Vasilescu B (2015) Wait for it: determinants of pull request evaluation latency on Github. In: 12th IEEE/ACM working conference on mining software repositories, MSR 2015, Florence, Italy, May 16–17, 2015, pp 367–371
-* http://arxiv.org:443/find/all/1/ti:+github/0/1/0/all/0/1
-
+* Search for arxiv articles about Github: http://arxiv.org:443/find/all/1/ti:+github/0/1/0/all/0/1
+* Coding Together at Scale: GitHub as a Collaborative Social Network
+  * https://arxiv.org/abs/1407.2535
