@@ -1,7 +1,12 @@
-## How are open source communities currently measuring participation?
+# How is open source participation currently being measured?
 
-### OpenStack Survey
+## Community Metrics
+
+### OpenStack
 * https://www.openstack.org/analytics
+* http://activity.openstack.org/dash/browser/
+* http://activity.openstack.org/dash/reports/2015-q3/pdf/2015-q3_OpenStack_report.pdf
+* https://speakerdeck.com/jgbarah/the-quantitative-state-of-the-open-cloud-2015-edition
 * "Capabilities for open source technology innovation: a study of collaboration characteristics across OpenStack project participants", Allison Randal, not published, will provide link once available
 
 ### Meego 
@@ -25,12 +30,16 @@
 
 ### Mozilla Participation Metrics project 
 * https://wiki.mozilla.org/ParticipationSystems/Participation_Metrics
-Right now we don’t have the information we need -- across Mozilla -- to make informed decisions or gauge our performance on participation of core contributors.
+* Right now we don’t have the information we need -- across Mozilla -- to make informed decisions or gauge our performance on participation of core contributors.
 * Contribution metrics -- clear measures of activity/contribution from available data sources
   * looks at counts of things, basic dashboard, naive metrics
 * Community sentiment -- clear understanding of the sentiment, health and interest areas of our communities and Mozillians
   * Net Promoter Survey - http://feedbacklabs.org/blog/net-promoter-score-for-the-nonprofit-sector-what-weve-learned-so-far/
-See also - https://wiki.mozilla.org/ParticipationSystems/CommunityAnalytics
+* See also - https://wiki.mozilla.org/ParticipationSystems/CommunityAnalytics
+### Xen
+* * http://projects.bitergia.com/xen-project-dashboard/browser/
+
+## Non-project-specific Open Source Community Metrics
 
 ### "Top 5 OS Community Metrics"
 * https://opensource.com/business/15/12/top-5-open-source-community-metrics-track
@@ -53,11 +62,6 @@ See also - https://wiki.mozilla.org/ParticipationSystems/CommunityAnalytics
 * diversity - who is doing how much
   * pony/elephant factor (who is doing majority of work or is it distributed?)
     * https://ke4qqq.wordpress.com/2015/02/08/pony-factor-math/
-Examples:
-* http://activity.openstack.org/dash/browser/
-* http://projects.bitergia.com/xen-project-dashboard/browser/
-* http://activity.openstack.org/dash/reports/2015-q3/pdf/2015-q3_OpenStack_report.pdf
-* https://speakerdeck.com/jgbarah/the-quantitative-state-of-the-open-cloud-2015-edition
 
 ### Age/Turnover - https://www.oreilly.com/ideas/measure-your-open-source-communitys-age-to-keep-it-healthy
 * community aging chart
