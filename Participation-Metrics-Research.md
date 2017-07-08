@@ -60,7 +60,7 @@ Examples:
 * https://speakerdeck.com/jgbarah/the-quantitative-state-of-the-open-cloud-2015-edition
 
 ### Age/Turnover - https://www.oreilly.com/ideas/measure-your-open-source-communitys-age-to-keep-it-healthy
-    * community aging chart
+* community aging chart
 
 ## Github Research
 
