@@ -4,6 +4,64 @@
 * https://www.openstack.org/analytics
 * "Capabilities for open source technology innovation: a study of collaboration characteristics across OpenStack project participants", Allison Randal, not published, will provide link once available
 
+### Meego 
+* https://web.archive.org/web/20130529020832/http://wiki.meego.com/Metrics/Dashboard
+* Metrics proposed:
+  * Drupal members
+  * Bugzilla (bugs opened, bugs closed, active users)
+  * Mailing lists (members, posts, threads)
+  * gitorious (commits, employer details for committers) - should use Jon Corbet's scripts like are used in the LF yearly kernel data.
+  * Wiki (edits, new pages)
+  * Forums (members, posts)
+  * IRC (total comments, people on channel)
+  * Transifex (Languages, translators, strings translated)
+  * Community OBS (uploads, users)
+  * SDK downloads (potentially extrapolated from meego.com)
+  * Metrics/Mailing list queries: SQL queries against the MLStats database
+  * Metrics/MediaWiki queries: SQL queries against a MediaWiki database
+  * Metrics/IRC queries: SQL queries against the superseriousstats database
+  * Metrics/Forum queries: SQL queries against the forum database
+  * Metrics/Bugzilla queries: SQL queries against the Bugzilla database
+
+### Mozilla Participation Metrics project 
+* https://wiki.mozilla.org/ParticipationSystems/Participation_Metrics
+Right now we don’t have the information we need -- across Mozilla -- to make informed decisions or gauge our performance on participation of core contributors.
+* Contribution metrics -- clear measures of activity/contribution from available data sources
+  * looks at counts of things, basic dashboard, naive metrics
+* Community sentiment -- clear understanding of the sentiment, health and interest areas of our communities and Mozillians
+  * Net Promoter Survey - http://feedbacklabs.org/blog/net-promoter-score-for-the-nonprofit-sector-what-weve-learned-so-far/
+See also - https://wiki.mozilla.org/ParticipationSystems/CommunityAnalytics
+
+### "Top 5 OS Community Metrics"
+* https://opensource.com/business/15/12/top-5-open-source-community-metrics-track
+* activity of the community and how it evolves over time
+  * how much the community is doing
+  * number of commits gives a first idea about the volume of the development effort
+  * number of tickets opened provides insight into how many bugs are reported or new features are proposed
+  * number of messages in mailing lists or posts in forums gives an idea of how much discussion is being held in public
+* size - number of people participating
+  * how many people did a sizable chunk of the activity
+* performance - how people + processes are performing
+  * how long processes take to finish
+  * time to resolve tickets
+  * Time spent in code review—from the moment when a change to the code is proposed to the moment it is accepted
+    * how long to get proposed to change up to quality?
+  * how well the project is coping with pending work, such as the ratio of new to closed tickets, or the backlog of still non-completed code reviews
+    * are resources put into projects enough?
+* demographics
+  * age (time since members joined the community)
+* diversity - who is doing how much
+  * pony/elephant factor (who is doing majority of work or is it distributed?)
+    * https://ke4qqq.wordpress.com/2015/02/08/pony-factor-math/
+Examples:
+* http://activity.openstack.org/dash/browser/
+* http://projects.bitergia.com/xen-project-dashboard/browser/
+* http://activity.openstack.org/dash/reports/2015-q3/pdf/2015-q3_OpenStack_report.pdf
+* https://speakerdeck.com/jgbarah/the-quantitative-state-of-the-open-cloud-2015-edition
+
+### Age/Turnover - https://www.oreilly.com/ideas/measure-your-open-source-communitys-age-to-keep-it-healthy
+    * community aging chart
+
 ## Github Research
 
 ### Influence analysis of Github repositories
