@@ -27,6 +27,21 @@
   * Metrics/IRC queries: SQL queries against the superseriousstats database
   * Metrics/Forum queries: SQL queries against the forum database
   * Metrics/Bugzilla queries: SQL queries against the Bugzilla database
+* Examples 
+  * 439,963 unique people visited this month (430,070 last month).
+  * 1,796,288 pageviews (1,857,907 last month); 599,573 total visits (597,658 last month)
+  * 25,801 people are members of MeeGo.com (was 24,019 last month)
+  * Dev ML subscribers = 4772; Community = 3736; iL10N = 2607; SDK = 3197
+  * Mailing Lists: 5890 posts this month; 200 people posted 2+ msgs
+  * Forums: 2255 posts. 242 people posted 2+ messages
+  * New Bugs Created: 1938; Bugs Resolved: 2871
+  * Downloads: 52,627 1.2 Netbook, 626 1.2 IVI, 1505 1.1 N900, 3072 Tablet
+  * Active Users: Estimated at 800 – 1000 people.
+  * Mailing Lists: 302 people with unique email addresses posted (308 last month)
+  * Forums: 412 people posted at least one item (262 last month)
+  * Bugzilla: 773 people performed some action (624 last month)
+  * Wiki: 276 edited the wiki (205 last month)
+  * IRC: 410-520 people logged into #meego simultaneously most days
 
 ### Mozilla Participation Metrics project 
 * https://wiki.mozilla.org/ParticipationSystems/Participation_Metrics
@@ -36,8 +51,33 @@
 * Community sentiment -- clear understanding of the sentiment, health and interest areas of our communities and Mozillians
   * Net Promoter Survey - http://feedbacklabs.org/blog/net-promoter-score-for-the-nonprofit-sector-what-weve-learned-so-far/
 * See also - https://wiki.mozilla.org/ParticipationSystems/CommunityAnalytics
+
 ### Xen
-* * http://projects.bitergia.com/xen-project-dashboard/browser/
+* http://projects.bitergia.com/xen-project-dashboard/browser/
+
+Puppet community metrics
+* https://events.linuxfoundation.org/images/stories/pdf/lceu2012_foster.pdf
+* things to measure:
+  * Measure progress in your community over time
+  * Who contributes
+  * Where are people contributing
+  * Spot trends
+  * Gauge interest
+  * Learn more about key contributors
+  * Recognize contributions
+ * Examples (Puppet)
+   * 4864 members & 1249 messages in Puppet-Users
+   * 899 members and 157 messages in Puppet-Dev
+   * 916 nicks on #puppet IRC channel
+   * 1731 Puppet Forge users & 577 modules
+   * 3526 Redmine accounts
+   * 399 forks / 1014 watchers of Puppet
+   * 6 month comparison of ^^
+  * Bugs:
+    * who is filing
+    * who is resolving
+    * correlation to releases
+    * who is participating in other ways (tagging/triage)
 
 ## Non-project-specific Open Source Community Metrics
 
@@ -63,7 +103,8 @@
   * pony/elephant factor (who is doing majority of work or is it distributed?)
     * https://ke4qqq.wordpress.com/2015/02/08/pony-factor-math/
 
-### Age/Turnover - https://www.oreilly.com/ideas/measure-your-open-source-communitys-age-to-keep-it-healthy
+### Age/Turnover
+* https://www.oreilly.com/ideas/measure-your-open-source-communitys-age-to-keep-it-healthy
 * community aging chart
 
 ## Github Research
