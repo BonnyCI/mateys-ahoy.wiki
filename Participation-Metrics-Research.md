@@ -79,6 +79,15 @@ Puppet community metrics
     * correlation to releases
     * who is participating in other ways (tagging/triage)
 
+### Symphony
+ * http://blog.symphony.foundation/2016-by-the-numbers
+ * Metrics in report:
+   * Hosted project count by state of repo (# of projects in a given state, archived, active, etc)
+   * # commits per week per org over time (to show velocity)
+   * size of working group standards document (admitted it's a crude measure) over time (to show "participation")
+     * individual vs total working group activity (this goes up over time while individual trends down)
+   * contributor location (also admitted to be rough)
+
 ## Non-project-specific Open Source Community Metrics
 
 ### "Top 5 OS Community Metrics"
