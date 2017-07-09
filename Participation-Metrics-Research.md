@@ -90,6 +90,36 @@ Puppet community metrics
 
 ## Non-project-specific Open Source Community Metrics
 
+### Overview of data extraction tools/methods for Open Source
+* http://fastwonderblog.com/2016/01/30/extracting-data-from-open-source-communities/
+* Many of the tools linked have not been updated in YEARS
+* Many are just simple scripts that depend on having a lot of local infrastructure set up
+* Metrics Grimoire - https://metricsgrimoire.github.io
+  * Set of pretty basic python scripts that interface with different data sources
+* Source code repo log extraction - https://metricsgrimoire.github.io/CVSAnalY/
+  * breaks up commit messages and throws them into a database
+  * could be useful as a guide for unfamiliar version control tools
+* Community Network visualization - http://gource.io/
+  * looks pretty interesting, author has another blog post on this linked below.
+* Mailing List Analytics - https://metricsgrimoire.github.io/MailingListStats/
+  * breaks up fields and throws it into a database
+  * "analysis" is sql queries you write from what i can tell
+* Bugs (bicho) - https://github.com/MetricsGrimoire/Bicho
+  * breaks up fields and throws it into a database
+  * possible reference for seeing api's for different bug trackers
+
+### Visualization for FLOSS community analysis
+* http://fastwonderblog.com/2015/08/04/network-analysis-and-community-visualizations/
+
+### Grimoire Labs - Software Development Analytics 
+* https://grimoirelab.github.io/
+* Looks like Bitergia folks
+* More about infrastructure and data pipeline from peeking at the projects
+* depends on local installs of mysql, redis, elasticsearch
+* Not well documented, also seems really rough around the edges
+* All in python, seems like R could be a good alternative
+* Training manual: https://www.gitbook.com/book/jgbarah/grimoirelab-training/details
+
 ### "Top 5 OS Community Metrics"
 * https://opensource.com/business/15/12/top-5-open-source-community-metrics-track
 * activity of the community and how it evolves over time
