@@ -88,6 +88,9 @@ Puppet community metrics
      * individual vs total working group activity (this goes up over time while individual trends down)
    * contributor location (also admitted to be rough)
 
+### R community
+* consensus via commits - https://www.r-bloggers.com/the-social-dynamics-of-the-r-core-team/
+
 ## Non-project-specific Open Source Community Metrics
 
 ### Overview of data extraction tools/methods for Open Source
