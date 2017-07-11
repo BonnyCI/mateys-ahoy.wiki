@@ -55,7 +55,7 @@
 ### Xen
 * http://projects.bitergia.com/xen-project-dashboard/browser/
 
-Puppet community metrics
+### Puppet community metrics
 * https://events.linuxfoundation.org/images/stories/pdf/lceu2012_foster.pdf
 * things to measure:
   * Measure progress in your community over time
